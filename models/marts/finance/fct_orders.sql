@@ -28,3 +28,4 @@ select * from final
 
 -- adding two comments to demo slim CI
 -- adding yet another comment to demo slim ci
+-- third comment
